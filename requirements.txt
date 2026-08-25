@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pymupdf
+sqlalchemy
+pydantic
+openai
+python-dotenv
+streamlit
+requests
